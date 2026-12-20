@@ -1,5 +1,13 @@
 # cf-worker-email
 
+> **Retired 2026-12-20.** This Worker has been replaced. The contact form on jacksonwearn.com is now
+> handled by the same Worker that serves the site, in
+> [`jcwearn/jackson-wearn`](https://github.com/jcwearn/jackson-wearn) under
+> [`src/worker/`](https://github.com/jcwearn/jackson-wearn/tree/main/src/worker). The behaviour
+> described below carried over, with one addition: it only sends from `jacksonwearn.com` and `www`,
+> so the Worker's preview URLs can't send mail. This repository is archived and kept as history;
+> nothing here is deployed.
+
 The Cloudflare Worker behind the contact form on [jacksonwearn.com](https://jacksonwearn.com).
 
 > **This is a read-only published snapshot.** Development happens in a private
